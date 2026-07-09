@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#2e7d32"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f8e9"
+textColor = "#1b5e20"
+linkColor = "#2e7d32"
+codeTextColor = "#33691e"
+codeBackgroundColor = "#f1f8e9"
+borderColor = "#c8e6c9"
+redColor = "#c62828"
+orangeColor = "#ef6c00"
+yellowColor = "#f9a825"
+greenColor = "#2e7d32"
+blueColor = "#1565c0"
+violetColor = "#6a1b9a"
+grayColor = "#546e7a"
+font = "'Poppins':https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+baseFontSize = 16
+headingFont = "'Poppins':https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap"
+baseRadius = "12px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = false
+
+[theme.sidebar]
+backgroundColor = "#f1f8e9"
+textColor = "#1b5e20"
